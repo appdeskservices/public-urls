@@ -13,6 +13,15 @@ The links work once GitHub Pages is on (see [Setup](#setup)).
 | Privacy Policy | https://appdeskservices.github.io/public-urls/blackhole-rampage/site/privacy-policy.html |
 | Terms & Conditions | https://appdeskservices.github.io/public-urls/blackhole-rampage/site/terms.html |
 
+## Snoozlings
+
+| Page | URL |
+|---|---|
+| Home | https://appdeskservices.github.io/public-urls/snoozlings/site/ |
+| Customer Support | https://appdeskservices.github.io/public-urls/snoozlings/site/support.html |
+| Privacy Policy | https://appdeskservices.github.io/public-urls/snoozlings/site/privacy-policy.html |
+| Terms & Conditions | https://appdeskservices.github.io/public-urls/snoozlings/site/terms.html |
+
 All games: https://appdeskservices.github.io/public-urls/
 
 ## Setup
